@@ -1,6 +1,6 @@
 Right now Floodspark Counterespionage Firewall for WordPress can...
 
-## Detect
+## Detect and Block
 * Tor browser, with minor delay
 * Chrome Incognito, with minor delay, over HTTPS
 * Firefox Private Browsing
